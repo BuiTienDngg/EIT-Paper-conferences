@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../pio"
+		},
+		{
+			"name": "EIT_V4",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
